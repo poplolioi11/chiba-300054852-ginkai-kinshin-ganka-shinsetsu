@@ -1,0 +1,51 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《銀海金針眼科新説》三冊（越智高崧，文久元年，千葉大學附屬圖書館亥鼻分館，國書 300054852） / Ginkai kinshin, Ganka shinsetsu — A Japanese Work on Ophthalmology in Three Volumes (1861)",
+  "url": "https://github.com/poplolioi11/chiba-300054852-ginkai-kinshin-ganka-shinsetsu/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-26",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "眼科",
+    "Ophthalmology",
+    "眼科史",
+    "History of ophthalmology",
+    "眼睛疾病",
+    "Eye diseases",
+    "眼部發炎",
+    "Ocular inflammation",
+    "結膜",
+    "Conjunctiva",
+    "角膜",
+    "Cornea",
+    "醫學翻譯",
+    "Medical translation",
+    "醫學術語",
+    "Medical terminology",
+    "江戶時代",
+    "Edo period",
+    "漢文",
+    "Literary Chinese",
+    "片假名",
+    "Katakana",
+    "日本古籍",
+    "Japanese rare books",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054852-ginkai-kinshin-ganka-shinsetsu",
+  "license": "CC-BY-4.0"
+}

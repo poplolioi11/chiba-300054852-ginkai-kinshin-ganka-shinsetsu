@@ -1,0 +1,18 @@
+{
+  "frames": 90,
+  "layout_regions": 2205,
+  "units": 1556,
+  "marked_groups": 12,
+  "gap_signs": 0,
+  "annotation_rows": 92,
+  "physical_units": 1552,
+  "additional_lines": 4,
+  "additional_units": {
+    "002R01": "wrapper",
+    "002R02": "wrapper",
+    "002R03": "wrapper",
+    "089L04": "horizontal"
+  },
+  "reading_frames": 83,
+  "reading_units": 1556
+}
