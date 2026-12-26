@@ -2,9 +2,9 @@
   "frames": 90,
   "layout_regions": 2205,
   "units": 1556,
-  "marked_groups": 12,
+  "marked_groups": 127,
   "gap_signs": 0,
-  "annotation_rows": 92,
+  "annotation_rows": 127,
   "physical_units": 1552,
   "additional_lines": 4,
   "additional_units": {
@@ -14,5 +14,6 @@
     "089L04": "horizontal"
   },
   "reading_frames": 83,
-  "reading_units": 1556
+  "reading_units": 1556,
+  "decisions": 5205
 }
